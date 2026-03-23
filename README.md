@@ -1,5 +1,5 @@
-## Hi there 👋
-# 👋 Hi, I'm Keerthi Prabhakar
+##
+# 👋 Heya, I'm Kee
 
 📍 Dublin, Ireland
 
