@@ -13,7 +13,7 @@
 
 Detail-oriented **Security Engineer** with 8+ years of global experience across consulting, financial services, aviation, and energy sectors.
 
-I specialize in **threat detection, incident response, insider risk, and cloud security**, with a strong backend engineering foundation in **Java, microservices, and distributed systems**.
+I specialize in **threat detection, incident response, insider risk, and cloud security**, with a strong backend engineering foundation in **Python, microservices, and distributed systems**.
 
 I build and scale:
 
